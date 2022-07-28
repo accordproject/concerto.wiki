@@ -28,3 +28,13 @@ July 14 - July 21 , 2022
 * Working on converting the concerto data model format to JSON Schema , using Concerto tools .
 * Researching and understanding Concerto model in a better way .
 
+July 21 - July 28 , 2022
+* Studied the Concert Model in more depth .
+* Converted and tested the existing "concerto compile " command , that converts CTO to JsonSchema .
+* Identified some of the changes that need to be done in "JsonSchemaVisitor" , so that the generated Schema is more imformative & can be used in forms .
+* Changes Identified  : 
+  1. Currently the existing schema generated only shows "required" elements , it would be go to have a separate "optional" elements in the schema .
+  2. Redundant namespaces in the same schema .
+ 
+
+
