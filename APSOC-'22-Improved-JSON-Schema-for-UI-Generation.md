@@ -20,6 +20,13 @@ July 20 , 2022
 * Discussed on how to convert Concerto data model format to JSON Schema . 
 * Discussed in depth about the project steps and how to convert JSON Schema to UI Schema in order to further use it .
 
+Meeting 3 :
+July 28, 2022
+* Met Matt and discussed about the future scope of project. 
+* Generation of UI Schema using Decorators . 
+* Decided to have a weekly meetup with Matt , twice a week .
+
+
 ***
 
 ### Updates 
@@ -32,9 +39,14 @@ July 21 - July 28 , 2022
 * Studied the Concert Model in more depth .
 * Converted and tested the existing "concerto compile " command , that converts CTO to JsonSchema .
 * Identified some of the changes that need to be done in "JsonSchemaVisitor" , so that the generated Schema is more imformative & can be used in forms .
-* Changes Identified  : 
-  1. Currently the existing schema generated only shows "required" elements , it would be go to have a separate "optional" elements in the schema .
-  2. Redundant namespaces in the same schema .
+
+July 28 , 2022 - August 1, 2022 ( Current Status ) 
+* Met Up with Matt , and discussed about how to move ahead in generating UI Schema through Concerto Model .
+* Used "Decorators" to generate a new UI Schema from the Concerto Model.
+* Made changes in the "JsonSchemaVisitor" so that it can autogenerate UI Schema from the Concerto model in a separate file along with JsonSchema.
+* Would be adding a demo video here .
+
  
+
 
 
