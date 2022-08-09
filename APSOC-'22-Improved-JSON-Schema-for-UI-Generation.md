@@ -26,6 +26,20 @@ July 28, 2022
 * Generation of UI Schema using Decorators . 
 * Decided to have a weekly meetup with Matt , twice a week .
 
+Meeting 4:
+August 1, 2022 
+* Discussed about the issues that I was facing in generation of UI Schema .
+*  Also discussed why is the UI Schema splitting up into 2 parts .
+
+Meeting 5 :
+August 3 , 2022 
+* Met up with Matt and discussed about the UI generation and decided where can we place the function for UI Generation .
+* Figured out about the incompatibilty of generated JsonSchema , with the react-json-schema form , and decided to play along with the "rootType" to get a compatible schema generated . 
+* Discussed about the midterm project demo .
+
+Meeting 6 : 
+August 4,2022
+* Prepared for the mid term demo evaluation.
 
 ***
 
@@ -44,7 +58,18 @@ July 28 , 2022 - August 1, 2022 ( Current Status )
 * Met Up with Matt , and discussed about how to move ahead in generating UI Schema through Concerto Model .
 * Used "Decorators" to generate a new UI Schema from the Concerto Model.
 * Made changes in the "JsonSchemaVisitor" so that it can autogenerate UI Schema from the Concerto model in a separate file along with JsonSchema.
-* Would be adding a demo video here .
+
+August 1,2022 - August 9 , 2022 (Current Status )
+* Figured out the problem in generation of UI Schema , and working on that function , also wrote a function for generation of UI schema , and tried to   correct it once . 
+
+* Presented the work done to the Technology wg group on August 4, 2022
+
+* Demo for the current generated UI Schema : 
+
+* Worked on adding rootType paramater as an option , in schema generation and successfully completed it . 
+Here is a demo for the same : [demo(rootType)](https://www.loom.com/share/87e0db99d59c404dbf1499743998d517)
+
+
 
  
 
