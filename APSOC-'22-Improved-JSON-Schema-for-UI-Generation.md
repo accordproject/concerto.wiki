@@ -64,7 +64,7 @@ August 1,2022 - August 9 , 2022 (Current Status )
 
 * Presented the work done to the Technology wg group on August 4, 2022
 
-* Demo for the current generated UI Schema : 
+* Demo for the current generated UI Schema : [uischema current](https://www.loom.com/share/5f9e573f436841c39ac827e983790409)
 
 * Worked on adding rootType paramater as an option , in schema generation and successfully completed it . 
 Here is a demo for the same : [demo(rootType)](https://www.loom.com/share/87e0db99d59c404dbf1499743998d517)
