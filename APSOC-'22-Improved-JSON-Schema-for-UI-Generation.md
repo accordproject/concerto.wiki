@@ -54,7 +54,7 @@ July 21 - July 28 , 2022
 * Converted and tested the existing "concerto compile " command , that converts CTO to JsonSchema .
 * Identified some of the changes that need to be done in "JsonSchemaVisitor" , so that the generated Schema is more imformative & can be used in forms .
 
-July 28 , 2022 - August 1, 2022 ( Current Status ) 
+July 28 , 2022 - August 1, 2022
 * Met Up with Matt , and discussed about how to move ahead in generating UI Schema through Concerto Model .
 * Used "Decorators" to generate a new UI Schema from the Concerto Model.
 * Made changes in the "JsonSchemaVisitor" so that it can autogenerate UI Schema from the Concerto model in a separate file along with JsonSchema.
