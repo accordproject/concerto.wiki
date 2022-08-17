@@ -69,7 +69,12 @@ August 1,2022 - August 9 , 2022 (Current Status )
 * Worked on adding rootType paramater as an option , in schema generation and successfully completed it . 
 Here is a demo for the same : [demo(rootType)](https://www.loom.com/share/87e0db99d59c404dbf1499743998d517)
 
+August 15,2022 - Current Status 
+*  Successfully generated the UISchema as well as the JsonSchema for the .cto model . 
 
+* Will now be moving onto creating a library for the same . 
+
+*  Here is a demo for the same : [demo (current)](https://www.loom.com/share/0a2094cd50e8417bb6916776f02018a9) 
 
  
 
