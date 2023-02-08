@@ -152,6 +152,10 @@ set ComplexTypeSet {
   o Person
 }
 
+set RelationshipSet {
+  --> Person
+}
+
 ```
  
 ## Specification
@@ -163,7 +167,17 @@ set ComplexTypeSet {
 ## Serialization
 
 ```json
+// StringSet
 ["foo", "bar", "baz"]
+
+// EnumSet
+["ONE", "TWO"]
+
+// ComplexTypeSet 
+[{ "$class": "Person", ... }, { "$class": "Person", ... }] 
+
+// RelationshipSet
+["resource1", "resource2"] 
 ```
 
 # Union
