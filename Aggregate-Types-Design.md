@@ -4,7 +4,7 @@
 
 A specification for introducing aggregate types into the Concerto language.
 
-For example, in the Concerto Modelling Language:
+For example:
 
 ```cs
 map AddressBook {
@@ -32,7 +32,7 @@ concept MyConcept {
 
 ## Definitions
 
-These definitions are used in future examples
+These definitions are used in the worked examples in this document.
 
 ```cs
 concept Thing {}
@@ -50,8 +50,10 @@ event Activity {}
 ```
 
 # Map
+
+The `map` declaration holds key-value pairs and remembers the original insertion order of the keys. 
+
 ## Examples
-These examples use the type variable syntax (e.g. with implicit generic type declaration of Record<S, T>. Although they all can be represented in all other syntax alternatives too.
 
 ```cs
 map Dictionary {
@@ -122,6 +124,7 @@ concept Concept {
 
 1. Each `map` declaration must have two properties.
 2. One (and only one) of the properties is modified by a `key` modifier to indicate that it is the type of the key in the map.
+2. The other property indicates the type of the value in the map.
 3. Ordering of values in a map follows the insertion order.
 4. Maps should be implemented using the JavaScript [`Map` object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map). We inherit the semantics of that implementation here.
 5. Serialization and deserialization should maintain the order of elements in the object.
@@ -139,6 +142,9 @@ Concerto maps are serialized to JSON objects with keys serialized to strings. Th
 ```
 
 # Sets
+
+The `set` declaration lets you store unique values of any type, whether primitive values, identified complex types or relationships.
+
 ## Examples
 ```cs
 
