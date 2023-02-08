@@ -54,6 +54,8 @@ The `map` declaration holds key-value pairs and remembers the original insertion
 ## Examples
 
 ```cs
+namespace com.acme@1.0.0
+
 map Dictionary {
   o String key
   o String
@@ -118,6 +120,11 @@ concept Concept {
 
 ```
 
+Imports
+```
+import com.acme@1.0.0.Dictionary
+```
+
 ## Specification
 
 1. Each `map` declaration must have two properties.
@@ -126,6 +133,7 @@ concept Concept {
 3. Ordering of values in a map follows the insertion order.
 4. Maps should be implemented using the JavaScript [`Map` object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map). We inherit the semantics of that implementation here.
 5. Serialization and deserialization should maintain the order of elements in the object.
+6. The fully qualified type name follow the same format as for `concept` declarations, e.g. `namespace@version.TypeName`
 
 
 ## Serialization
@@ -169,6 +177,7 @@ set RelationshipSet {
 1. A value in a set must only appear once.
 2. The order of values in a set respects the order that entries were added to the set.
 3. Sets should be implemented using the JavaScript [`Set` object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set). We inherit the semantics of that implementation here.
+6. The fully qualified type name follow the same format as for `concept` declarations, e.g. `namespace@version.TypeName`
 
 ## Serialization
 
