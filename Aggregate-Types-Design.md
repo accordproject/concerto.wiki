@@ -141,7 +141,7 @@ Concerto maps are serialized to JSON objects with keys serialized to strings. Th
 
 # Sets
 
-The `set` declaration lets you store unique values of any type, whether primitive values, identified complex types or relationships.
+The `set` declaration lets you store unique values for a type. Supported types a primitive values, identified complex types, enums and relationships.
 
 ## Examples
 ```cs
