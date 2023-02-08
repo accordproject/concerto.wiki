@@ -63,7 +63,7 @@ map Checklist {
 }
 
 map Timeline {
-  o DateTime key  // similarly for any primitive type
+  o DateTime key  // similarly for any primitive type, except Integer, Long, Double.
   o Activity
 }
 
@@ -119,10 +119,15 @@ concept Concept {
 ## Specification
 
 1. Each `map` declaration must have two properties.
-2. One (and only one) of the properties is modified by a `key` modifier to indicate that it is the type of the key in the map. 
-3. ...
+2. One (and only one) of the properties is modified by a `key` modifier to indicate that it is the type of the key in the map.
+3. Ordering of values in a map follows the insertion order.
+4. Maps should be implemented using the JavaScript [`Map` object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map). We inherit the semantics of that implementation here.
+5. Serialization and deserialization should maintain the order of elements in the object.
+
 
 ## Serialization
+
+Concerto maps are serialized to JSON objects with keys serialized to strings. This why we don't allow number index types. The value is the normal JSON serialization of the value.
 
 ```json
 {
@@ -151,12 +156,14 @@ set ComplexTypeSet {
  
 ## Specification
 
-1. ...
+1. A value in a set must only appear once.
+2. The order of values in a set respects the order that entries were added to the set.
+3. Sets should be implemented using the JavaScript [`Set` object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set). We inherit the semantics of that implementation here.
 
 ## Serialization
 
 ```json
-[TBD]
+["foo", "bar", "baz"]
 ```
 
 # Union
