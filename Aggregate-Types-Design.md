@@ -147,6 +147,10 @@ Concerto maps are serialized to JSON objects with keys serialized to strings. Th
 }
 ```
 
+## Code Generation
+
+Impact on code generation tools: [TBD]
+
 # Sets
 
 The `set` declaration lets you store unique values for a type. Supported types a primitive values, identified complex types, enums and relationships.
@@ -195,6 +199,10 @@ set RelationshipSet {
 ["resource1", "resource2"] 
 ```
 
+## Code Generation
+
+Impact on code generation tools: [TBD]
+
 # Union
 ## Example
 ```cs
@@ -218,3 +226,7 @@ concept Agreement {
 ```json
 [TBD]
 ```
+
+## Code Generation
+
+Impact on code generation tools: [TBD]
