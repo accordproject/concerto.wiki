@@ -62,8 +62,8 @@ map Dictionary {
 }
 
 map Checklist {
-  o String key
   o Boolean
+  o String key // order of properties is not important 
 }
 
 map Timeline {
