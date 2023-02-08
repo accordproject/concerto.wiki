@@ -70,7 +70,7 @@ map Timeline {
 }
 
 map AddressBook {
-  o GUID key
+  o GUID key // similarly for scalars that extend one of the supported primitive key types.
   o Person
 }
 
