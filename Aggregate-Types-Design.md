@@ -1,3 +1,5 @@
+> This is a working draft document
+
 # Aggregate Types
 
 A specification for introducing aggregate types into the Concerto language.
