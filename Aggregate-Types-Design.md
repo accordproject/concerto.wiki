@@ -20,6 +20,10 @@ union Party {
   o Charity
 }
 
+list People {
+  o Person
+}
+
 concept MyConcept {
   o AddressBook people
   o MyFruit fruit
