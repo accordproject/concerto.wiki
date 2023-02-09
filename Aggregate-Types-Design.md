@@ -20,7 +20,7 @@ union Party {
   o Charity
 }
 
-list People {
+list Friends {
   o Person
 }
 
