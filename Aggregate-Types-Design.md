@@ -146,7 +146,7 @@ Concerto maps are serialized to JSON objects with keys serialized to strings. Th
 
 ```json
 {
- "$class": "AddressBook",
+ "$class": "com.acme@1.0.0.AddressBook",
  "value": {
     "123-34-12-1234": { "$class": "Person", ... },
     "234-45-56-1234": { "$class": "Person", ... }
@@ -195,17 +195,13 @@ set RelationshipSet {
 ## Serialization
 
 ```json
-// StringSet
-["foo", "bar", "baz"]
+{ "$class": "com.acme@1.0.0.StringSet", "value": ["foo", "bar", "baz"] }
 
-// EnumSet
-["ONE", "TWO"]
+{ "$class": "com.acme@1.0.0.EnumSet", "value": ["ONE", "TWO"] }
 
-// ComplexTypeSet 
-[{ "$class": "Person", ... }, { "$class": "Person", ... }] 
+{ "$class": "com.acme@1.0.0.ComplexTypeSet", "value": [{ "$class": "Person", ... }, { "$class": "Person", ... }]  }
 
-// RelationshipSet
-["resource1", "resource2"] 
+{ "$class": "com.acme@1.0.0.RelationshipSet", "value": ["resource1", "resource2"]  }
 ```
 
 ## Code Generation
