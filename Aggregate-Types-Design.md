@@ -6,7 +6,7 @@ For example:
 
 ```cs
 map AddressBook {
-  o GUID key
+  o GUID
   o Person
 }
 
@@ -61,42 +61,42 @@ The `map` declaration holds key-value pairs and remembers the original insertion
 namespace com.acme@1.0.0
 
 map Dictionary {
-  o String key
+  o String
   o String
 }
 
 map Checklist {
+  o String
   o Boolean
-  o String key // order of properties is not important 
 }
 
 map Timeline {
-  o DateTime key  // similarly for any primitive type, except Integer, Long, Double.
+  o DateTime // similarly for any primitive type, except Integer, Long, Double.
   o Activity
 }
 
 map AddressBook {
-  o GUID key // similarly for scalars that extend one of the supported primitive key types.
+  o GUID // similarly for scalars that extend one of the supported primitive key types.
   o Person
 }
 
 map AddressBook2 {
-  o GUID key
+  o GUID
   --> Person
 }
 
 map StateMachine {
-  o Phase key
+  o Phase
   o String
 }
 
 map Library {
-  o String key
+  o String
   o Dictionary
 }
 
 map MarriageRegister {
-  o Person key
+  o Person
   o Person
 }
 
@@ -118,7 +118,7 @@ concept Concept {
 
 // NOT SUPPORTED
 // map Bad {
-//   o Thing key
+//   o Thing
 //   o Person
 // }
 
