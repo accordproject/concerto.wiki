@@ -91,7 +91,7 @@ map Library {
   o Dictionary
 }
 
-map Marriage {
+map MarriageRegister {
   o Person key
   o Person
 }
@@ -106,7 +106,7 @@ concept Concept {
   o Dictionary[] arrayOfRecords
   o Dictionary optionalRecord optional
   o Library library // nested record
-  o Marriage marriages // complex key
+  o MarriageRegister marriages // complex key
 
   // NOT SUPPORTED
   // --> Dictionary record1
