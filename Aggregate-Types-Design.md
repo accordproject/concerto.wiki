@@ -146,8 +146,11 @@ Concerto maps are serialized to JSON objects with keys serialized to strings. Th
 
 ```json
 {
-  "123-34-12-1234": { "$class": "Person", ... },
-  "234-45-56-1234": { "$class": "Person", ... }
+ "$class": "AddressBook",
+ "value": {
+    "123-34-12-1234": { "$class": "Person", ... },
+    "234-45-56-1234": { "$class": "Person", ... }
+ }
 }
 ```
 
