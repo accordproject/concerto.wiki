@@ -1,4 +1,4 @@
-> This is a working draft document
+> This is a working draft document and **is not representative of the final implementation**.
 
 A specification for introducing aggregate types into the Concerto language.
 
